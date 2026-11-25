@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Insurance event" />
+			<Item Name="Columns.dgpComment.Caption" Value="Comment" />
+			<Item Name="Columns.dgpEventDate.Caption" Value="Event date" />
+			<Item Name="Columns.dgpManager.Caption" Value="Manager" />
+			<Item Name="Columns.dgpParentInsurance.Caption" Value="Parent insurance" />
+			<Item Name="Columns.dgpRecoveryAmount.Caption" Value="Recovery amount, EUR" />
+			<Item Name="Columns.dgpSubject.Caption" Value="Subject" />
+			<Item Name="EventsProcessSchema.Caption" Value="Business process" />
+		</Items>
+	</Group>
+</Resources>

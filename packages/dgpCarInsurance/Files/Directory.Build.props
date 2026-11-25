@@ -1,0 +1,9 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/dgpCarInsurance/Schemas/Activity/Activity.cs" Condition="Exists('$(PkgPath)/dgpCarInsurance/Schemas/Activity/Activity.cs')" />
+		<Compile Include="$(PkgPath)/dgpCarInsurance/Schemas/dgpInsurance/dgpInsurance.cs" Condition="Exists('$(PkgPath)/dgpCarInsurance/Schemas/dgpInsurance/dgpInsurance.cs')" />
+		<Compile Include="$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceCarType/dgpInsuranceCarType.cs" Condition="Exists('$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceCarType/dgpInsuranceCarType.cs')" />
+		<Compile Include="$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceEvent/dgpInsuranceEvent.cs" Condition="Exists('$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceEvent/dgpInsuranceEvent.cs')" />
+		<Compile Include="$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceStatus/dgpInsuranceStatus.cs" Condition="Exists('$(PkgPath)/dgpCarInsurance/Schemas/dgpInsuranceStatus/dgpInsuranceStatus.cs')" />
+	</ItemGroup>
+</Project>

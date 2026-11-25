@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="AddonConfig.Rules.17320594-db97-ed00-6dac-16168d4e1023.Caption" Value="Apply static filter: Manager" />
+			<Item Name="AddonConfig.Rules.5a6af374-e97f-a210-eb77-7eb21ac350a4.Caption" Value="Set values: Price, EUR" />
+			<Item Name="Caption" Value="Insurance (Business rules)" />
+		</Items>
+	</Group>
+</Resources>

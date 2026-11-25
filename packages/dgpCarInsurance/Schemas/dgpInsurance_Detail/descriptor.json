@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a8ba2ab4-fe8e-4219-ada0-372e1b52e011",
+    "Name": "dgpInsurance_Detail",
+    "ModifiedOnUtc": "\/Date(1795077960000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Insurance detail",
+    "DependsOn": []
+  }
+}

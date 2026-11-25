@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "487976e4-04e8-48cf-9a7a-130aeb112b7c",
+    "Name": "dgpInsuranceRelatedPage",
+    "ModifiedOnUtc": "\/Date(1795170451000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Insurance (Page settings)",
+    "DependsOn": []
+  }
+}

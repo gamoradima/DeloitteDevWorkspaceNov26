@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "9ce768da-5296-4ff4-8295-4334952363dd",
+    "Name": "dgpUselessProcess",
+    "ModifiedOnUtc": "\/Date(1795603987000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Useless process",
+    "DependsOn": []
+  }
+}

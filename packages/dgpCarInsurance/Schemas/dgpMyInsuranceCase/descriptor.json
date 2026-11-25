@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "4dacb7c4-ca10-4cdb-994c-aa68a7563b74",
+    "Name": "dgpMyInsuranceCase",
+    "ModifiedOnUtc": "\/Date(1795508424000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "My Insurance Case",
+    "DependsOn": []
+  }
+}

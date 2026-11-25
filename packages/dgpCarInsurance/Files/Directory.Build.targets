@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/dgpCarInsurance/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/dgpCarInsurance/Data/**" />
+		<Compile Remove="$(PkgPath)/dgpCarInsurance/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/dgpCarInsurance/Schemas\**" />
+		<Compile Remove="$(PkgPath)/dgpCarInsurance/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/dgpCarInsurance/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/dgpCarInsurance/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/dgpCarInsurance/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/dgpCarInsurance/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/dgpCarInsurance/Resources/**" />
+		<None Remove="$(PkgPath)/dgpCarInsurance/Assemblies/**" />
+		<None Remove="$(PkgPath)/dgpCarInsurance/Data/**" />
+		<None Remove="$(PkgPath)/dgpCarInsurance/SqlScripts/**" />
+		<None Remove="$(PkgPath)/dgpCarInsurance/Schemas/**" />
+		<None Remove="$(PkgPath)/dgpCarInsurance/Resources/**" />
+  </ItemGroup>
+</Project>

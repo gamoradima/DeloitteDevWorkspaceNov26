@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1e9970da-7296-4e9f-b78e-a2194548d6a3",
+    "Name": "dgpInsuranceCarType",
+    "ModifiedOnUtc": "\/Date(1795083828000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insurance car type",
+    "DependsOn": []
+  }
+}

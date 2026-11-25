@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "26bdb448-52de-4dd2-bc83-527e5a220bc1",
+    "Name": "dgpInsuranceBusinessRule",
+    "ModifiedOnUtc": "\/Date(1795169726000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Insurance (Business rules)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c2e11ac4-ad47-486f-9d7b-b8e82cb0096b",
+    "Name": "dgpInsurance",
+    "ModifiedOnUtc": "\/Date(1795513305000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Insurance",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e2cfc0cf-5cfe-4bc9-9829-bd78280752f6",
+    "Name": "dgpInsuranceEventFormPage",
+    "ModifiedOnUtc": "\/Date(1795172306000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Insurance event form page",
+    "DependsOn": []
+  }
+}

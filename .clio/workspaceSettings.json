@@ -1,0 +1,9 @@
+{
+  "Packages": [
+    "dgpCarInsurance",
+    "Custom"
+  ],
+  "ApplicationVersion": "8.1.3",
+  "IgnorePackages": [],
+  "ExternalPackages": []
+}

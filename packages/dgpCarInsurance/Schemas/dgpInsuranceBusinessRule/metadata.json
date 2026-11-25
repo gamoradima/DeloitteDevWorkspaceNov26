@@ -1,0 +1,174 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "26bdb448-52de-4dd2-bc83-527e5a220bc1",
+      "A2": "dgpInsuranceBusinessRule",
+      "A5": "c1a8c583-75b5-4812-87f0-2852a14f3073",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "a3eeaf31-0936-4dd2-967b-848c0fdf8083",
+      "B8": "10.1.796.0",
+      "AD1": "c2e11ac4-ad47-486f-9d7b-b8e82cb0096b",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "17320594-db97-ed00-6dac-16168d4e1023",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "27bb9568-a3e9-44bc-f57e-7de7c5633500",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetFilter",
+                    "UId": "c7db529b-9cbd-6504-a1c3-c8cb3d954a44",
+                    "BRA2": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                      "UId": "81c5768c-d267-e575-e6e6-17ae6d0058e9",
+                      "BRE2": "AttributeValue",
+                      "BRX1": "dgpManager"
+                    },
+                    "BRA3": {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                      "UId": "20af3ad7-d383-dd06-d332-17580faf08b2",
+                      "BVE1": "{\"items\":{\"3690c8c7-fecc-49d4-866e-c91f324acfc0\":{\"filterType\":4,\"comparisonType\":3,\"isEnabled\":true,\"trimDateTimeParameterToDate\":false,\"leftExpression\":{\"expressionType\":0,\"columnPath\":\"Type\"},\"isAggregative\":false,\"dataValueType\":10,\"referenceSchemaName\":\"ContactType\",\"rightExpressions\":[{\"expressionType\":2,\"parameter\":{\"dataValueType\":10,\"value\":{\"Name\":\"Employee\",\"Id\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"value\":\"60733efc-f36b-1410-a883-16d83cab0980\",\"displayValue\":\"Employee\"}}}]}},\"logicalOperation\":0,\"isEnabled\":true,\"filterType\":6,\"rootSchemaName\":\"Contact\"}"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "a6f41b7f-7dea-e48e-4d01-fb5d9712b980",
+                "BRT2": 2
+              }
+            ],
+            "BR3": "BusinessRule_0c48f54"
+          },
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "5a6af374-e97f-a210-eb77-7eb21ac350a4",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "1c9da080-c57b-3d66-f510-f805665ca642",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetValues",
+                    "UId": "ad67bd64-db22-dbba-44eb-4e4b39802f72",
+                    "BSVS1": [
+                      {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSetValueItem",
+                        "UId": "268456fb-7b52-a716-e162-391b54dede5e",
+                        "BRA2": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "fb58e743-4567-d28d-59c2-372080cd2bc0",
+                          "BRE1": "Float2",
+                          "BRE2": "AttributeValue",
+                          "BRX1": "dgpPrice",
+                          "BRX2": "null"
+                        },
+                        "BRA3": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFormulaExpression",
+                          "UId": "917395cf-31ff-b9b9-80cd-1913239f32d8",
+                          "BRE2": "Formula",
+                          "BRF1": [
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "94b50937-6d86-82bf-29f0-28cb04f42111",
+                              "BRP1": "dgpInsuranceIdParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                                "UId": "027ec297-acc8-ef31-fab8-58a96f1207bd",
+                                "BRE2": "AttributeValue",
+                                "BRX1": "Id"
+                              }
+                            },
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "3c251614-aba9-56de-c404-a7f63d1c265e",
+                              "BRP1": "dgpInsurancefieldValuesParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleContextExpression",
+                                "UId": "312634a7-2546-55f1-7317-3746349aa891"
+                              }
+                            }
+                          ],
+                          "BRF2": {
+                            "UId": "15557d18-583e-79e5-3a5b-25191bbe87a8",
+                            "A2": "",
+                            "BSA1": "PowerFx",
+                            "BSA2": "#dgpInsuranceRecord.dgpAmount#/ 100",
+                            "BSA3": "Text",
+                            "BSA4": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaVariable",
+                                "UId": "aa96c283-93b3-02e5-4e4a-bb057138ce78",
+                                "A2": "dgpInsuranceRecord",
+                                "BSD1": "Record",
+                                "BSD3": "Lookup",
+                                "BSD2": {
+                                  "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaRecordVariableConfig",
+                                  "UId": "a7f146f6-f04b-9941-a5ee-323a6c48fb7f",
+                                  "A2": "VariableConfig",
+                                  "BSE1": "dgpInsurance",
+                                  "BSF2": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "dgpInsuranceIdParameter"
+                                  },
+                                  "BSF4": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "dgpInsurancefieldValuesParameter"
+                                  },
+                                  "BSF3": []
+                                }
+                              }
+                            ],
+                            "BSA5": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "66b92708-1a0c-7c91-e000-21132925aa24",
+                                "A2": "dgpInsuranceIdParameter",
+                                "BSC2": "Guid"
+                              },
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "319cb16f-f75d-ae02-8bb4-cf5698c8fed2",
+                                "A2": "dgpInsurancefieldValuesParameter",
+                                "BSC2": "Text"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "14c2b6b2-45e0-16ba-8ec4-a246c7b6d7e1",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "93067fbf-9f26-3b2e-4101-98158d30ed2c",
+                "BRT1": "dgpAmount"
+              }
+            ],
+            "BR3": "BusinessRule_5f26d1b"
+          }
+        ]
+      }
+    }
+  }
+}

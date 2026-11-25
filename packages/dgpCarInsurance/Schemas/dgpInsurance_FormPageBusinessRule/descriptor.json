@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "9d6e8b32-5027-4289-ab8e-c753429ddd67",
+    "Name": "dgpInsurance_FormPageBusinessRule",
+    "ModifiedOnUtc": "\/Date(1795168665000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Insurance form page (Business rules)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a72596b7-b9ba-4f42-8804-dac83587d28e",
+    "Name": "dgpInsuranceMiniPage",
+    "ModifiedOnUtc": "\/Date(1795170384000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Insurance mini page",
+    "DependsOn": []
+  }
+}

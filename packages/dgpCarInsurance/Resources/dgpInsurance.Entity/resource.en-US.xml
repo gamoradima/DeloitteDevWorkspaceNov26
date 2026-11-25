@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Insurance" />
+			<Item Name="Columns.dgpAmount.Caption" Value="Insurance amount, EUR" />
+			<Item Name="Columns.dgpCarType.Caption" Value="Car type" />
+			<Item Name="Columns.dgpComment.Caption" Value="Comment" />
+			<Item Name="Columns.dgpCustomer.Caption" Value="Customer" />
+			<Item Name="Columns.dgpEndDate.Caption" Value="End date" />
+			<Item Name="Columns.dgpInsuranceNumber.Caption" Value="Insurance number" />
+			<Item Name="Columns.dgpLicensePlate.Caption" Value="Car license plate number" />
+			<Item Name="Columns.dgpManager.Caption" Value="Manager" />
+			<Item Name="Columns.dgpName.Caption" Value="Name" />
+			<Item Name="Columns.dgpPrice.Caption" Value="Price, EUR" />
+			<Item Name="Columns.dgpStartDate.Caption" Value="Start date" />
+			<Item Name="Columns.dgpStatus.Caption" Value="Status" />
+			<Item Name="Columns.dgpVIN.Caption" Value="VIN" />
+		</Items>
+	</Group>
+</Resources>

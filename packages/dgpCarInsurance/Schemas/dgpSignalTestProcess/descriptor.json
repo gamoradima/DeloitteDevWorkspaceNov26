@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "e74f1e44-7b37-4c06-b386-18f395003b95",
+    "Name": "dgpSignalTestProcess",
+    "ModifiedOnUtc": "\/Date(1795536870000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Signal test process",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "517bca5b-d56e-46d4-ac16-0a9cc077340a",
+    "Name": "dgpTestProcess",
+    "ModifiedOnUtc": "\/Date(1795430216000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Test process",
+    "DependsOn": []
+  }
+}
