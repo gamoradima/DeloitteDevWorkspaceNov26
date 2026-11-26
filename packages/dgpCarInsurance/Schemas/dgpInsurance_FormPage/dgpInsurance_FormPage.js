@@ -47,6 +47,25 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 			},
 			{
 				"operation": "insert",
+				"name": "PushMeButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(PushMeButton_caption)#",
+					"color": "accent",
+					"size": "medium",
+					"iconPosition": "left-icon",
+					"icon": "copilot-rewrite-friendly-icon",
+					"clicked": {
+						"request": "usr.PushButtonRequest"
+					},
+					"clickMode": "default"
+				},
+				"parentName": "CardToggleContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
 				"name": "TestProcessButton",
 				"values": {
 					"type": "crt.Button",
@@ -69,7 +88,7 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 				},
 				"parentName": "CardToggleContainer",
 				"propertyName": "items",
-				"index": 0
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -246,7 +265,7 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 			},
 			{
 				"operation": "insert",
-				"name": "StartDate",
+				"name": "DeductibleAmount",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
@@ -254,13 +273,13 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 						"row": 3,
 						"rowSpan": 1
 					},
-					"type": "crt.DateTimePicker",
-					"label": "$Resources.Strings.PDS_dgpStartDate_8xmq9wc",
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_dgpDeductibleAmount_4vdx586",
+					"control": "$PDS_dgpDeductibleAmount_4vdx586",
+					"readonly": true,
 					"placeholder": "",
 					"labelPosition": "auto",
-					"tooltip": "",
-					"pickerType": "datetime",
-					"control": "$PDS_dgpStartDate_8xmq9wc"
+					"tooltip": ""
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
@@ -295,7 +314,7 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 			},
 			{
 				"operation": "insert",
-				"name": "EndDate",
+				"name": "StartDate",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
@@ -304,12 +323,12 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 						"rowSpan": 1
 					},
 					"type": "crt.DateTimePicker",
-					"label": "$Resources.Strings.PDS_dgpEndDate_mhh8y1m",
+					"label": "$Resources.Strings.PDS_dgpStartDate_8xmq9wc",
 					"placeholder": "",
 					"labelPosition": "auto",
 					"tooltip": "",
 					"pickerType": "datetime",
-					"control": "$PDS_dgpEndDate_mhh8y1m"
+					"control": "$PDS_dgpStartDate_8xmq9wc"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
@@ -343,7 +362,7 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 			},
 			{
 				"operation": "insert",
-				"name": "Comment",
+				"name": "EndDate",
 				"values": {
 					"layoutConfig": {
 						"column": 1,
@@ -351,13 +370,13 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 						"row": 5,
 						"rowSpan": 1
 					},
-					"type": "crt.Input",
-					"label": "$Resources.Strings.PDS_dgpComment_yfc3k3q",
-					"control": "$PDS_dgpComment_yfc3k3q",
+					"type": "crt.DateTimePicker",
+					"label": "$Resources.Strings.PDS_dgpEndDate_mhh8y1m",
 					"placeholder": "",
+					"labelPosition": "auto",
 					"tooltip": "",
-					"multiline": false,
-					"labelPosition": "auto"
+					"pickerType": "datetime",
+					"control": "$PDS_dgpEndDate_mhh8y1m"
 				},
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
@@ -385,6 +404,28 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 				"parentName": "GeneralInfoTabContainer",
 				"propertyName": "items",
 				"index": 9
+			},
+			{
+				"operation": "insert",
+				"name": "Comment",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"colSpan": 1,
+						"row": 6,
+						"rowSpan": 1
+					},
+					"type": "crt.Input",
+					"label": "$Resources.Strings.PDS_dgpComment_yfc3k3q",
+					"control": "$PDS_dgpComment_yfc3k3q",
+					"placeholder": "",
+					"tooltip": "",
+					"multiline": false,
+					"labelPosition": "auto"
+				},
+				"parentName": "GeneralInfoTabContainer",
+				"propertyName": "items",
+				"index": 10
 			},
 			{
 				"operation": "insert",
@@ -880,6 +921,11 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 								}
 							}
 						}
+					},
+					"PDS_dgpDeductibleAmount_4vdx586": {
+						"modelConfig": {
+							"path": "PDS.dgpDeductibleAmount"
+						}
 					}
 				}
 			},
@@ -948,7 +994,39 @@ define("dgpInsurance_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**S
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
+		handlers: /**SCHEMA_HANDLERS*/[
+			{
+				request: "usr.PushButtonRequest",
+				/* Implementation of the custom query handler. */
+				handler: async (request, next) => {
+					console.log("Button works...");
+					Terrasoft.showInformation("My button was pressed.");
+					var price = await request.$context.PDS_dgpPrice_n8cp52k;
+					console.log("Price = " + price);
+					request.$context.PDS_dgpComment_yfc3k3q = "comment from JS code!";
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			},
+			{
+				request: "crt.HandleViewModelAttributeChangeRequest",
+				/* The custom implementation of the system query handler. */
+				handler: async (request, next) => {
+      				if (request.attributeName === 'PDS_dgpPrice_n8cp52k') {		        // if price changed
+						let price = await request.$context.PDS_dgpPrice_n8cp52k;
+						let deductibleAmount = 0;
+						if (price) {
+							deductibleAmount = price * 3.0;
+						}
+						request.$context.PDS_dgpDeductibleAmount_4vdx586 = deductibleAmount;
+					}
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			}
+
+
+		]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
 		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/
 	};

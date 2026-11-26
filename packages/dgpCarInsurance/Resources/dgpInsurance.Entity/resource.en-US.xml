@@ -7,6 +7,7 @@
 			<Item Name="Columns.dgpCarType.Caption" Value="Car type" />
 			<Item Name="Columns.dgpComment.Caption" Value="Comment" />
 			<Item Name="Columns.dgpCustomer.Caption" Value="Customer" />
+			<Item Name="Columns.dgpDeductibleAmount.Caption" Value="Deductible amount, EUR" />
 			<Item Name="Columns.dgpEndDate.Caption" Value="End date" />
 			<Item Name="Columns.dgpInsuranceNumber.Caption" Value="Insurance number" />
 			<Item Name="Columns.dgpLicensePlate.Caption" Value="Car license plate number" />
